@@ -1,0 +1,6 @@
+@VaultGuard.API_HostAddress = http://localhost:5070
+
+GET {{VaultGuard.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
